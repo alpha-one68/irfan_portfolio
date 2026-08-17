@@ -1,0 +1,12 @@
+<!-- Header -->
+    <header>
+        <div class="container">
+            <h2 class="logo">Portfolio</h2>
+
+            <nav>
+                {% if request.path != '/' %}
+                <a href="{% url 'index' %}">Home</a>
+                {% endif %}
+            </nav>
+        </div>
+    </header>
